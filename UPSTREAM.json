@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-12-06T10:58:00Z",
+  "upstreams": [
+    {
+      "id": "ibelick",
+      "repo": "https://github.com/ibelick/skills",
+      "commit": "aa3806d9817883d1c9d7a0a31d14d22d2da06571",
+      "license": "MIT",
+      "local_dir": "ibelick",
+      "source_subdir": "skills",
+      "skills": [
+        "baseline-ui",
+        "component-canvas",
+        "create-canvas",
+        "create-design-md",
+        "device-frames",
+        "extract-taste",
+        "filming-software",
+        "fixing-accessibility",
+        "fixing-metadata",
+        "fixing-motion-performance",
+        "improve-ui",
+        "photographing-software",
+        "session-reels",
+        "ui-skills-root"
+      ]
+    },
+    {
+      "id": "benjitaylor",
+      "repo": "https://github.com/benjitaylor/skills",
+      "commit": "299140fafd08df55a9c234e610c3f64af3f45531",
+      "license": "MIT",
+      "local_dir": "benjitaylor/stageshow",
+      "source_subdir": "stageshow",
+      "excluded": [
+        "playground"
+      ],
+      "skills": [
+        "stageshow"
+      ]
+    }
+  ]
+}
